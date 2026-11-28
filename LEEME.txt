@@ -1,0 +1,61 @@
+EDUGES PRO - GESTIÓN DE ESTUDIANTES
+Gisfredo Vélez García | Ficha 3186704
+Instructor Julio César Velosa Castañeda
+GA7-220501096-AA2-EV01 | Noviembre 2026
+
+EJECUTAR EN WINDOWS
+1. Extraer todo el ZIP en una carpeta.
+2. Abrir PowerShell y ejecutar java -version. Se requiere Java 17 o superior.
+   Descarga de Java: https://adoptium.net/
+3. Hacer doble clic en ejecutar.bat. Se abre el menú de consola.
+4. Seleccionar una opción de 1 a 5 y presionar Enter.
+   La opción 0 cierra el programa.
+5. Los datos se guardan en datos/eduges.mv.db y permanecen al volver a abrir.
+   La carpeta datos se crea en el primer inicio.
+El paquete incluye el controlador H2 y las clases compiladas para Java 17.
+Para modificar y compilar, instalar JDK 17 o superior y abrir compilar.bat.
+En Linux, ejecutar sh ejecutar.sh desde la carpeta del proyecto.
+
+PRUEBA MANUAL
+Crear un estudiante ficticio con documento DEMO-01, nombre Ana Prueba y curso 6A.
+Listar y buscar su ID. Actualizar el curso a 6B. Cerrar y volver a abrir para
+verificar persistencia. Eliminar por ID y confirmar con SI. Consultar otra vez.
+Un documento duplicado se rechaza. Los campos vacíos y los IDs inválidos se
+rechazan. La cancelación de eliminación conserva el registro.
+
+ALCANCE Y DISEÑO
+Se eligió el módulo académico de estudiantes como implementación autónoma
+para esta evidencia. Se usan Java 17, JDBC y H2 2.3.232 en disco.
+Corresponde a los casos de uso registrar, consultar, actualizar y eliminar
+estudiantes. Se adapta el módulo de Eduges Pro a una aplicación de consola.
+La integración con el frontend, sus roles y su servicio de datos queda
+fuera del alcance de esta implementación académica autónoma.
+
+ESTRUCTURA
+modelo/Estudiante: datos y validación.
+persistencia/Conexion: DriverManager y URL jdbc:h2:file:./datos/eduges.
+persistencia/EstudianteDao: SQL parametrizado, CRUD y recursos JDBC.
+aplicacion/Principal: menú y mensajes en español.
+sql/esquema.sql: estructura de referencia de la tabla.
+build/: compilación entregada.
+lib/: dependencia JDBC incluida.
+
+ESTÁNDARES
+Paquetes en minúsculas (co.eduges.modelo, persistencia y aplicacion).
+Clases PascalCase, métodos y variables camelCase.
+UTF-8 y sangría de dos espacios. PreparedStatement para parámetros SQL.
+try-with-resources para cerrar conexión, consultas y resultados.
+Validación de longitudes, documento único y confirmación para eliminar.
+
+VERSIONAMIENTO Y ENTREGA
+El ZIP incluye el historial Git local de construcción (.git).
+git log --oneline permite consultarlo.
+PENDIENTE antes de entregar: publicar en GitHub el contenido y el historial,
+completar ENLACE_REPOSITORIO.txt con el enlace real y volver a generar el ZIP.
+En el chat se guiará la publicación en la cuenta del aprendiz.
+
+REFERENCIAS
+Git: https://git-scm.com/docs
+H2: https://h2database.com/html/features.html
+JDBC: https://docs.oracle.com/en/java/javase/17/docs/api/java.sql/java/sql/package-summary.html
+Dependencia H2: https://repo.maven.apache.org/maven2/com/h2database/h2/2.3.232/

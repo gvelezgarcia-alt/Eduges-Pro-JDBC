@@ -1,0 +1,57 @@
+VERIFICACIÓN EJECUTADA CON JAVA 21 (clases compiladas para Java 17)
+PASS creación, consulta por ID, actualización, documento duplicado.
+PASS persistencia entre procesos, ID inexistente e inválido.
+PASS cancelar eliminación, eliminar y verificar persistencia de eliminación.
+
+EDUGES PRO | Gestión de estudiantes | JDBC
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: Documento: Nombre completo: Curso: Estudiante creado con ID 1
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: Documento: Nombre completo: Curso: El documento ya está registrado.
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: ID: 1 | DEMO-01 | Ana Prueba | 6A
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: ID: 1 | DEMO-01 | Ana Prueba | 6A
+Documento: Nombre completo: Curso: Estudiante actualizado.
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: EDUGES PRO | Gestión de estudiantes | JDBC
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: 1 | DEMO-01 | Ana Prueba | 6B
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: ID: Estudiante no encontrado.
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: ID: Dato inválido: For input string: "abc"
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: ID: 1 | DEMO-01 | Ana Prueba | 6B
+Escriba SI para eliminar: Eliminación cancelada.
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: 1 | DEMO-01 | Ana Prueba | 6B
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: EDUGES PRO | Gestión de estudiantes | JDBC
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: ID: 1 | DEMO-01 | Ana Prueba | 6B
+Escriba SI para eliminar: Estudiante eliminado.
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: Todavía no hay estudiantes.
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: EDUGES PRO | Gestión de estudiantes | JDBC
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: Todavía no hay estudiantes.
+
+1 Crear | 2 Listar | 3 Buscar | 4 Actualizar | 5 Eliminar | 0 Salir
+Opción: 
