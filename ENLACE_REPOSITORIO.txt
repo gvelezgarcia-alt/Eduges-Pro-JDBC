@@ -1,7 +1,1 @@
-Evidencia GA7-220501096-AA2-EV01
-Aprendiz Gisfredo Vélez García
-
-PENDIENTE DE PUBLICACIÓN.
-Crear el repositorio Eduges-Pro-JDBC en la cuenta del aprendiz y reemplazar
-este texto con su enlace HTTPS después de verificar la subida del proyecto.
-El repositorio Programa-Git corresponde al ejercicio anterior.
+﻿https://github.com/gvelezgarcia-alt/Eduges-Pro-JDBC
